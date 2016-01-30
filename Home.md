@@ -59,4 +59,6 @@ Tibialyzer recognizes when you advance in level. If the `Automatically Copy Skil
 
 <img align="right" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/experiencegain.png" alt="experience gain notification">
 
-Tibialyzer also keeps track of the experience you gain. Using the exact formula that is used by the Tibia client itself, it can compute the experience per hour you are currently earning. You can view this by executing the `exp@` command, which can be conveniently hotkeyed to a single key using the [AutoHotkey Integration](https://github.com/Mytherin/Tibialyzer/wiki/AutoHotkey-Guide). You will no longer have to stand still while you mouseover the skill tab to view the experience you are earning.
+Tibialyzer also keeps track of the experience you gain. Using the exact formula that is used by the Tibia client itself, it can compute the experience per hour you are currently earning. 
+
+You can view this by executing the `exp@` command, which can be conveniently hotkeyed to a single key using the [AutoHotkey Integration](https://github.com/Mytherin/Tibialyzer/wiki/AutoHotkey-Guide). You will no longer have to stand still while you mouseover the skill tab to view the experience you are earning.
