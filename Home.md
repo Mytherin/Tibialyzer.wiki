@@ -44,3 +44,9 @@ For more information about the AutoHotkey integration, see the [AutoHotkey Guide
 While hunting, Tibialyzer tracks all items that drop. Tibialyzer can also inform you when valuable items drop so you can be sure that you do not leave valuable loot behind. 
 
 For more information about notifications, see the [Notification Guide](https://github.com/Mytherin/Tibialyzer/wiki/Notification-Guide).
+
+## Screenshots
+
+Tibialyzer can automatically take screenshots of Tibia for you when certain events happen. It can take screenshots for you when you advance in level, when you find valuable loot or when you die. It will save these screenshots in the `Screenshot` folder where the Tibialyzer application is placed. 
+
+For more information about screenshots, see the [Screenshot Guide](https://github.com/Mytherin/Tibialyzer/wiki/Screenshot-Guide).
