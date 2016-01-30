@@ -15,3 +15,6 @@ However, support for Linux (using Mono) is being worked on.
 
 ### Uninstall Instructions
  To uninstall Tibialyzer, simply delete the Tibialyzer folder. Tibialyzer does not modify anything on your computer aside from the folder it is located in.
+
+### Quick Start Guide
+After you have installed Tibialyzer, you might want to take a look at the [Quick Start Guide](https://github.com/Mytherin/Tibialyzer/wiki/Quick-Start-Guide).
