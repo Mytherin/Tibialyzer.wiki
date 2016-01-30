@@ -10,4 +10,4 @@ Setting | Description
 
 Below is a screenshot that was automatically taken on my death.
 
-![Death Screenshot](http://i.imgur.com/UV2gVVA.png)
+![Death Screenshot](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/deathscreenshot.png)
