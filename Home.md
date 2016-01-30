@@ -1,4 +1,4 @@
-<img align="right" src="http://i.imgur.com/ANUR7iM.png" alt="Me and my Friends in Tibia, Left To Right: Mytherin, Amel Cyrom, Martincc">
+<img align="right" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/tibiagroup.png" alt="Me and my Friends in Tibia, Left To Right: Mytherin, Amel Cyrom, Martincc">
 # Tibialyzer
 Tibialyzer is an extension made for the MMORPG Tibia. It scans the server log and messages from the Tibia client in real-time by reading its memory, and gathers various statistics, such as loot found from creatures and damage dealt by party members.
 
@@ -6,7 +6,7 @@ For information on downloading and installing Tibialyzer, see the [Installation 
 
 ## Loot Management
 
-<img align="right" src="http://i.imgur.com/WaZHhDg.png" alt="demon loot image">
+<img align="right" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/loot.png" alt="demon loot image">
 
 Tibialyzer automatically scans any loot you find from creatures you kill. In addition, it keeps track of the experience you earn and how long you have been hunting. 
 
@@ -21,7 +21,7 @@ At any time, you can check anything about the Tibia world without needing to lea
 
 For more information about browsing the Tibialyzer database, see the [Information Guide](https://github.com/Mytherin/Tibialyzer/wiki/Information-Guide).
 
-<img align="right" src="http://i.imgur.com/9dhHcte.png" alt="damage image">
+<img align="right" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/damagechart.png" alt="damage image">
 
 ## Damage Chart
 
@@ -39,7 +39,7 @@ For more information about the AutoHotkey integration, see the [AutoHotkey Guide
 
 ## Loot Notifications
 
-<img align="right" src="http://i.imgur.com/WsFSBcb.png" alt="demon notification">
+<img align="right" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/demonnotification.png" alt="demon notification">
 
 While hunting, Tibialyzer tracks all items that drop. Tibialyzer can also inform you when valuable items drop so you can be sure that you do not leave valuable loot behind. 
 
@@ -54,3 +54,9 @@ For more information about screenshots, see the [Screenshot Guide](https://githu
 ## Advancements
 
 Tibialyzer recognizes when you advance in level. If the `Automatically Copy Skill Advances To Clipboard` setting is enabled, these advances will be automatically copied to the clipboard for you, allowing you to easily share them with your friends by simply pressing `Ctrl+V`. You will no longer have to search through the Server Log to find these messages.
+
+## Experience Per Hour Display
+
+<img align="right" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/experiencegain.png" alt="experience gain notification">
+
+Tibialyzer also keeps track of the experience you gain. Using the exact formula that is used by the Tibia client itself, it can compute the experience per hour you are currently earning. You can view this by executing the `exp@` command, which can be conveniently hotkeyed to a single key using the [AutoHotkey Integration](https://github.com/Mytherin/Tibialyzer/wiki/AutoHotkey-Guide). You will no longer have to stand still while you mouseover the skill tab to view the experience you are earning.
