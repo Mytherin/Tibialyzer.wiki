@@ -1,9 +1,9 @@
 The stand-alone Tibia client has very limited options in terms of hotkey support. You can only hotkey items and abilities to the Function Keys, and you cannot remap anything else. However, by using AutoHotkey, it is possible to remap any keys you want in the stand-alone client. Tibialyzer has integrated AutoHotkey support. From within Tibialyzer, you can create and edit AutoHotkey scripts for use in Tibia. All you have to do is enter how you want to remap your keys, and Tibialyzer will take care of the ugly stuff.
 
-###### Installing AutoHotkey
+### Installing AutoHotkey
 AutoHotkey integration requires you to have AutoHotkey installed. If you do not have AutoHotkey installed already, go to the AutoHotkey section in Tibialyzer, and press the `Download AutoHotkey` button. This will download the AutoHotkey installer from [the official AutoHotkey website](http://ahkscript.org) and launch the installer for you. Complete the installation process to install AutoHotkey.
 
-###### Integrated AutoHotkey Support
+### Integrated AutoHotkey Support
 After you have installed AutoHotkey, you can start creating your AutoHotkey program from within Tibialyzer. To remap a key using AutoHotkey, the following syntax is used. 
 
 `PressedKey::MappedKey`
@@ -27,14 +27,14 @@ Now when we press `Ctrl+Enter`, the AutoHotkey script will be suspended and we c
 
 ![suspended](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/suspended.png)
 
-###### Hotkeying Tibialyzer Commands
+### Hotkeying Tibialyzer Commands
 Another feature provided by the Tibialyzer AutoHotkey integration is the ability to directly hotkey Tibialyzer Commands. This is done by hotkeying the key `Command=[command]`. For example, if we want to hotkey the `loot@` command to the key `[`, we would add the following line to the script.
 
 `[::Command=loot@`
  
 These commands send the command as a direct message to the Tibialyzer application, and are therefore a lot faster than the commands typed in chat, which must first be read from Tibia's memory. It is recommended that you hotkey Tibialyzer commands that you frequently use for convenience.
 
-####### How does it work?
+### How does it work?
 The integrated AutoHotkey support simply generates a `.ahk` file and launches that using AutoHotkey. The `.ahk` file is stored in the `Database` directory and can be used without Tibialyzer. Tibialyzer performs various conversions on the AutoHotkey script. First, it adds the following lines to the beginning of the file.
 
 ```
