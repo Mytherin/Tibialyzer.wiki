@@ -50,3 +50,7 @@ For more information about notifications, see the [Notification Guide](https://g
 Tibialyzer can automatically take screenshots of Tibia for you when certain events happen. It can take screenshots for you when you advance in level, when you find valuable loot or when you die. It will save these screenshots in the `Screenshot` folder where the Tibialyzer application is placed. 
 
 For more information about screenshots, see the [Screenshot Guide](https://github.com/Mytherin/Tibialyzer/wiki/Screenshot-Guide).
+
+## Advancements
+
+Tibialyzer recognizes when you advance in level. If the `Automatically Copy Skill Advances To Clipboard` setting is enabled, these advances will be automatically copied to the clipboard for you, allowing you to easily share them with your friends by simply pressing `Ctrl+V`. You will no longer have to search through the Server Log to find these messages.
