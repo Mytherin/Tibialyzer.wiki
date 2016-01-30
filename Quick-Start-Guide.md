@@ -29,7 +29,11 @@ Go ahead and give it a shot, type `creature@demon` in the Tibia chat window. If 
 
 #### Looking At Objects
 
-Instead of typing commands, you can also look at creatures, items and npcs in Tibia. When Tibialyzer detects that you have looked at an object, it will open a notification that contains information about that object. Go ahead and give it a shot, look (shift+click) at your armor or at a nearby creature or npc. Tibialyzer will open a notification that gives you more information about the object. If you dislike this feature, you can disable it by unchecking the box `Automatically View Looked At Objects` in the `Settings` tab.
+Instead of typing commands, you can also look at creatures, items and npcs in Tibia. When Tibialyzer detects that you have looked at an object, it will open a notification that contains information about that object. 
+
+Go ahead and give it a shot, look (shift+click) at your armor or at a nearby creature or npc. Tibialyzer will open a notification that gives you more information about the object. 
+
+If you dislike this feature, you can disable it by unchecking the box `Automatically View Looked At Objects` in the `Settings` tab.
 
 #### Important Settings
 
