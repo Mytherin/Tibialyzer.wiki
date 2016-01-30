@@ -1,0 +1,51 @@
+
+# Quick Start Guide
+
+When you start up Tibialyzer, it will automatically start scanning the Tibia client if one is running. Note that Tibialyzer relies on the server log for everything. You **must** have timestamps enabled, as Tibialyzer relies on timestamps to identify console messages. Enabling other console settings are optional, however, disabling them will make various parts of Tibialyzer not function properly. Enabling all options is recommended, as indicated in the image below.
+
+![enabled console options](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/console.png)
+
+
+#### Enabling Commands
+
+After you have started Tibialyzer, you will need to add the name of your character to the list of characters that Tibialyzer accepts commands from. Remove my name (Mytherin) from this list and replace it with the name of your own character.
+
+![add character name](http://i.imgur.com/vWtVMbJ.png)
+
+Any characters on this list are capable of sending commands to Tibialyzer from within the Tibia chat window. Commands are an easy way of controlling Tibialyzer without leaving the chat window, although using them is not necessary they are very convenient. Below is a list of example commands, and their result.
+
+Command | Outcome
+------------ | -------------
+`creature@demon` | Displays the items that a Demon can drop. 
+`item@golden armor` | Displays information about the item Golden Armor.
+`category@legs` | Displays all items in the Legs category.
+`hunt@100` | Displays hunts for characters around level 100.
+`loot@` | Displays all loot you have found so far.
+
+Go ahead and give it a shot, type `creature@demon` in the Tibia chat window. If you have added the name of your character to the command list then you will now see a popup displaying information about demons. A full list of all commands is displayed in the Help Section of Tibialyzer.
+
+#### Looking At Objects
+
+Instead of typing commands, you can also look at creatures, items and npcs in Tibia. When Tibialyzer detects that you have looked at an object, it will open a notification that contains information about that object. Go ahead and give it a shot, look (shift+click) at your armor or at a nearby creature or npc. Tibialyzer will open a notification that gives you more information about the object. If you dislike this feature, you can disable it by unchecking the box `Automatically View Looked At Objects` in the `Settings` tab.
+
+#### Important Settings
+
+Tibialyzer has a lot of settings that allow you to customize how everything works. Certain settings can have a big impact on how Tibialyzer functions. Below are some important settings for customizing Tibialyzer.
+
+###### Scanning Speed
+
+<img align="right" src="http://i.imgur.com/dMjL0ds.png" alt="scanning speed">
+
+Tibialyzer works by continuously scanning the memory of the Tibia application. The faster it repeats this scanning process, the faster Tibialyzer responds to in-game events, such as creatures being killed, commands given in chat and objects you look at. 
+
+However, faster scanning will use more CPU power, and may slow down your computer. You can adjust the `Scanning Speed` using the slider found under the `Settings` tab. 
+
+Reducing the scanning speed will make Tibialyzer use significantly less processing power. However, it will also respond significantly slower to in-game events.
+
+###### Notification Position
+
+<img align="right" src="http://i.imgur.com/xHihTYs.png" alt="notification position">
+
+By default, Tibialyzer notifications are shown in the Top-Left corner of the monitor that Tibia is on. However, if you have a smaller screen, these notifications can block part of the Tibia game window. 
+
+In this case, you might want to move the notifications to a different position. You can alter the position of the various types of notifications in the `Notifications` tab. 
