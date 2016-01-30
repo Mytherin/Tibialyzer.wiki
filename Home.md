@@ -12,14 +12,14 @@ Tibialyzer automatically scans any loot you find from creatures you kill. In add
 
 While you are hunting, you can quickly see the amount of items that have dropped, and the amount of creatures you have killed. You can easily check how much gold and experience you have earned, and share the information with other people later.
 
-For more information on loot and hunt management, see the Loot Management Guide.
+For more information on loot and hunt management, see the [Loot Management Guide](https://github.com/Mytherin/Tibialyzer/wiki/Loot-Management-Guide).
 
 ## Information About Tibia
 Tibialyzer has a database that contains information about everything in Tibia. It contains detailed information about creatures, items, npcs, hunting places, quests, outfits and mounts. 
 
 At any time, you can check anything about the Tibia world without needing to leave the client. You can easily check the weakness of creatures, what items they drop, the value of those items and where you can sell those items. 
 
-For more information about browsing the Tibialyzer database, see the Information Guide.
+For more information about browsing the Tibialyzer database, see the [Information Guide](https://github.com/Mytherin/Tibialyzer/wiki/Information-Guide).
 
 <img align="right" src="http://i.imgur.com/9dhHcte.png" alt="damage image">
 
@@ -29,16 +29,18 @@ In addition to keeping track of the loot you find and the experience you earn, T
 
 While hunting, you can check this information to see how much damage you and your friends are dealing, or check how much damage the creatures are dealing against you.
 
-For more information about the damage meter, see the Damage Meter Guide.
+For more information about the damage meter, see the [Damage Meter Guide](https://github.com/Mytherin/Tibialyzer/wiki/Damage-Meter-Guide).
 
 ## AutoHotkey Integration
 
 Tibialyzer has integrated AutoHotkey support. From within Tibialyzer, you can download and install AutoHotkey and easily setup an AutoHotkey profile that allows you to customize your hotkeys while playing Tibia. Tibialyzer will tell you when your AutoHotkey setup is **Suspended**. In addition, you can directly bind Tibialyzer commands using the integrated AutoHotkey support.
 
-For more information about the AutoHotkey integration, see the AutoHotkey Guide.
+For more information about the AutoHotkey integration, see the [AutoHotkey Guide](https://github.com/Mytherin/Tibialyzer/wiki/AutoHotkey-Guide).
 
 ## Loot Notifications
 
 <img align="right" src="http://i.imgur.com/WsFSBcb.png" alt="demon notification">
 
 While hunting, Tibialyzer tracks all items that drop. Tibialyzer can also inform you when valuable items drop so you can be sure that you do not leave valuable loot behind. 
+
+For more information about the notifications, see the [Notification Guide](https://github.com/Mytherin/Tibialyzer/wiki/Notification-Guide).
