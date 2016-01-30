@@ -30,7 +30,7 @@ Another feature provided by the Tibialyzer AutoHotkey integration is the ability
 
 `[::Command=loot@`
  
-These commands send the command as a direct message to the Tibialyzer application, and are therefore a lot faster than the commands typed in chat, which must first be read from the Tibia memory. It is recommended that you hotkey Tibialyzer commands that you frequently use for convenience.
+These commands send the command as a direct message to the Tibialyzer application, and are therefore a lot faster than the commands typed in chat, which must first be read from Tibia's memory. It is recommended that you hotkey Tibialyzer commands that you frequently use for convenience.
 
 ####### How does it work?
 The integrated AutoHotkey support simply generates a `.ahk` file and launches that using AutoHotkey. The `.ahk` file is stored in the `Database` directory and can be used without Tibialyzer. Tibialyzer performs various conversions on the AutoHotkey script. First, it adds the following lines to the beginning of the file.
@@ -45,3 +45,25 @@ These lines ensure that the AutoHotkey script is only active when the Tibia Clie
 The `Command=[command]` and `Suspend` are replaced with `SendMessage`, so pressing these buttons results in messages being send to the Tibialyzer Client, allowing it to respond to execute the command or show the `Suspended` notification.
 
 In addition, a few replacements are made to make life slightly more convenient for the user. `Ctrl+` is replaced by `^`, `Shift+` is replaced by `+` and `Alt+` is replaced by `!`. 
+
+###### Personal Hotkey Setup
+This is my personal hotkey setup, for inspiration.
+
+- `WASD`: Normal movement
+- `QEZC`: Diagonal movement
+- `X`: Mount
+- `R`: Healing Spells (`R`: exura, `Shift+R`: exura gran, `Ctrl+R`: exura vita)
+- `F`: Strike Spells (`F`: exori frigo, `Shift+F`: exori gran frigo, `Ctrl+F`: exori flam)
+- `V`: Heal Friend (`V`: exura sio "Amel Cyrom", `Shift+V`: exura sio "Martincc")
+- `T`: Haste (`T`: utani hur, `Shift+T`: utani gran hur)
+- `G`: Ice Wave
+- `B`: Terra Wave
+- `Y`: Switch Rods
+- `H`: Switch Boots/Rings
+- `Space`: Mass Healing
+- `1-3`: Mana Potions
+- `4`: Heal Party
+- `5`: Eat Brown Mushrooms
+- `6`: Shovel
+- `Middle Mouse`: Avalanche Rune
+- `Mouse Button 3`: Rope 
