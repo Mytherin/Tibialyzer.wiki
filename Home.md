@@ -1,1 +1,42 @@
-Welcome to the Tibialyzer wiki!
+<img align="right" src="http://i.imgur.com/ANUR7iM.png" alt="Me and my Friends in Tibia, Left To Right: Mytherin, Amel Cyrom, Martincc">
+# Tibialyzer
+Tibialyzer is an extension made for the MMORPG Tibia. It scans the server log and messages from the Tibia client in real-time by reading its memory, and gathers various statistics, such as loot found from creatures and damage dealt by party members.
+
+## Loot Management
+
+<img align="right" src="http://i.imgur.com/WaZHhDg.png" alt="demon loot image">
+
+Tibialyzer automatically scans any loot you find from creatures you kill. In addition, it keeps track of the experience you earn and how long you have been hunting. 
+
+While you are hunting, you can quickly see the amount of items that have dropped, and the amount of creatures you have killed. You can easily check how much gold and experience you have earned, and share the information with other people later.
+
+For more information on loot and hunt management, see the Loot Management Guide.
+
+## Information About Tibia
+Tibialyzer has a database that contains information about everything in Tibia. It contains detailed information about creatures, items, npcs, hunting places, quests, outfits and mounts. 
+
+At any time, you can check anything about the Tibia world without needing to leave the client. You can easily check the weakness of creatures, what items they drop, the value of those items and where you can sell those items. 
+
+For more information about browsing the Tibialyzer database, see the Information Guide.
+
+<img align="right" src="http://i.imgur.com/9dhHcte.png" alt="damage image">
+
+## Damage Chart
+
+In addition to keeping track of the loot you find and the experience you earn, Tibialyzer keeps track of all the damage that is dealt by players and by creatures. 
+
+While hunting, you can check this information to see how much damage you and your friends are dealing, or check how much damage the creatures are dealing against you.
+
+For more information about the damage meter, see the Damage Meter Guide.
+
+## AutoHotkey Integration
+
+Tibialyzer has integrated AutoHotkey support. From within Tibialyzer, you can download and install AutoHotkey and easily setup an AutoHotkey profile that allows you to customize your hotkeys while playing Tibia. Tibialyzer will tell you when your AutoHotkey setup is **Suspended**. In addition, you can directly bind Tibialyzer commands using the integrated AutoHotkey support.
+
+For more information about the AutoHotkey integration, see the AutoHotkey Guide.
+
+## Loot Notifications
+
+<img align="right" src="http://i.imgur.com/WsFSBcb.png" alt="demon notification">
+
+While hunting, Tibialyzer tracks all items that drop. Tibialyzer can also inform you when valuable items drop so you can be sure that you do not leave valuable loot behind. 
