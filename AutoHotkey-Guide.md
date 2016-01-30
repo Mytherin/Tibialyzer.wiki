@@ -23,7 +23,9 @@ While the AutoHotkey script is enabled, the `WASD` keys will now be used to move
 
 `Ctrl+Enter::Suspend`
 
-Now when we press `Ctrl+Enter`, the AutoHotkey script will be suspended and we can type as we normally would. We can then press `Ctrl+Enter` again to enable the AutoHotkey script and resume using `WASD` controls. While the AutoHotkey script is suspended, Tibialyzer displays a `Suspended` notification to indicate that you cannot use your normal hotkeys. 
+Now when we press `Ctrl+Enter`, the AutoHotkey script will be suspended and we can type as we normally would. We can then press `Ctrl+Enter` again to enable the AutoHotkey script and resume using `WASD` controls. While the AutoHotkey script is suspended, Tibialyzer displays a `Suspended` notification to indicate that you cannot use your normal hotkeys, as shown in the image below.
+
+![suspended](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/suspended.png)
 
 ###### Hotkeying Tibialyzer Commands
 Another feature provided by the Tibialyzer AutoHotkey integration is the ability to directly hotkey Tibialyzer Commands. This is done by hotkeying the key `Command=[command]`. For example, if we want to hotkey the `loot@` command to the key `[`, we would add the following line to the script.
