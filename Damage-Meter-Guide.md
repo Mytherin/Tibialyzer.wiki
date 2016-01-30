@@ -7,4 +7,4 @@ Command | Description
 
 Note that the damage meter is skewed in your favor. Damage events are only recorded if they occur on your screen. If another player damages creatures while not on your screen, that damage is not counted towards your damage meter. 
 
-![detailed damage view](http://i.imgur.com/626nDdr.png)
+![detailed damage view](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/damagedetails.png)
