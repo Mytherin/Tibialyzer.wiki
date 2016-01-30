@@ -17,7 +17,7 @@ Command | Description
 ------------ | -------------
 `item@[itemname]` | Displays information about [itemname]
 `[cityname]@[itemname]` | Searches for a NPC that buys or sells [itemname] in city [cityname]. For example, if you want to find which NPC sells mana potions in Darashia, you can use the command `darashia@mana potion`
-`category@[categoryname]` | Displays a list of all items that belong to [categoryname], e.g. `category@rods`
+`category@[categoryname]` | Displays a list of all items that belong to the category [categoryname], e.g. `category@rods`
 
 ###### NPCs
 Command | Description
