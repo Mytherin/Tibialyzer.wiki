@@ -1,4 +1,4 @@
-When you start up Tibialyzer, it will automatically start scanning the Tibia client if one is running. Note that Tibialyzer relies on the server log for everything. You **must** have timestamps enabled, as Tibialyzer relies on timestamps to identify console messages. Enabling other console settings are optional, however, disabling them will make various parts of Tibialyzer not function properly. Enabling all options is recommended, as indicated in the image below.
+When you start up Tibialyzer, it will automatically start scanning the Tibia client if one is running. Note that Tibialyzer relies on the server log for everything. You **must** have timestamps enabled, as Tibialyzer relies on timestamps to identify console messages. Other console settings are optional, however, disabling them will make various parts of Tibialyzer not function. Enabling all options is recommended, as indicated in the image below.
 
 ![enabled console options](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/console.png)
 
