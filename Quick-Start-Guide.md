@@ -1,4 +1,10 @@
-When you start up Tibialyzer, it will automatically start scanning the Tibia client if one is running. Note that Tibialyzer relies on the server log for everything. You **must** have timestamps enabled, as Tibialyzer relies on timestamps to identify console messages. Other console settings are optional, however, disabling them will make various parts of Tibialyzer not function. Enabling all options is recommended, as indicated in the image below.
+When you start up Tibialyzer, it will automatically start scanning the Tibia client if one is running. 
+
+Tibialyzer relies on the server log for everything. You **must** have timestamps enabled. Tibialyzer uses timestamps to quickly identify console messages. 
+
+Other console settings are optional, however, disabling them will make various parts of Tibialyzer not function. If you disable Status Messages, the Damage Chart will not work because there will be no damage messages in the server log.
+
+Enabling all options is recommended, as indicated in the image below.
 
 ![enabled console options](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/console.png)
 
@@ -9,7 +15,7 @@ After you have started Tibialyzer, you will need to add the name of your charact
 
 ![add character name](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/addname.png)
 
-Any characters on this list are capable of sending commands to Tibialyzer from within the Tibia chat window. Commands are an easy way of controlling Tibialyzer without leaving the chat window, although using them is not necessary they are very convenient. Below is a list of example commands, and their result.
+Any characters on this list are capable of sending commands to Tibialyzer from within the Tibia chat window. Commands are an easy way of controlling Tibialyzer without leaving the chat window. While using them is not necessary they are very convenient. Below is a list of example commands, and their result.
 
 Command | Outcome
 ------------ | -------------
