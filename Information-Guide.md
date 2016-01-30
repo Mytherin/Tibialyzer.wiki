@@ -1,6 +1,8 @@
+<img align="right" src="http://i.imgur.com/FsYg40V.png" alt="demon loot">
+
 Tibialyzer contains a vast amount of information about the Tibia world, which it can conveniently display to you while you are playing Tibia. In this guide, a set of commands is given for each of the types of objects that are present in the Tibia world. 
 
-If you perform a command that requires the name of an object in Tibia, such as `creature@[creaturename]`, and the creature with that name does not exist, Tibialyzer searches through all creatures for creatures that have [creaturename] in their name. 
+If you perform a command that requires the name of an object in Tibia, such as `creature@[creaturename]`, and the creature with that name does not exist, Tibialyzer will search all creatures for creatures that have [creaturename] in their name. 
 
 For example, the command `creature@lizard`, will return a list with all creatures with `Lizard` in their name. The command `creature@` will return a list of all creatures.
 
