@@ -12,6 +12,8 @@ Tibialyzer automatically scans any loot you find from creatures you kill. In add
 
 While you are hunting, you can quickly see the amount of items that have dropped, and the amount of creatures you have killed. You can easily check how much gold and experience you have earned, and share the information with other people later.
 
+In addition, it also allows you to save these log messages to a file. No longer will you have to remember to press `Save Window` after every hunt.
+
 For more information on loot and hunt management, see the [Loot Management Guide](https://github.com/Mytherin/Tibialyzer/wiki/Loot-Management-Guide).
 
 ## Information About Tibia
