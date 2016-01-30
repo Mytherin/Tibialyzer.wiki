@@ -2,7 +2,7 @@ When you start up Tibialyzer, it will automatically start scanning the Tibia cli
 
 Tibialyzer relies on the server log for everything. You **must** have timestamps enabled. Tibialyzer uses timestamps to quickly identify console messages. 
 
-Other console settings are optional, however, disabling them will make various parts of Tibialyzer not function. If you disable Status Messages, the Damage Chart will not work because there will be no damage messages in the server log.
+Other console settings are optional. However, disabling them will also disable various parts of Tibialyzer. If you disable Status Messages, the Damage Chart will not work because there are no damage messages in the server log.
 
 Enabling all options is recommended, as indicated in the image below.
 
