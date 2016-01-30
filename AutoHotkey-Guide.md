@@ -69,6 +69,7 @@ This is my personal hotkey setup, for inspiration.
 - `6`: Shovel
 - `Middle Mouse`: Avalanche Rune
 - `Mouse Button 3`: Rope 
+- `Mouse Button 4`: Obsidian Knife
 
 ###### Tibialyzer Commands
 - `[`: `loot@`
