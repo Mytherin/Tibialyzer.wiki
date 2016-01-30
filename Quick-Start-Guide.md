@@ -7,7 +7,7 @@ When you start up Tibialyzer, it will automatically start scanning the Tibia cli
 
 After you have started Tibialyzer, you will need to add the name of your character to the list of characters that Tibialyzer accepts commands from. Remove my name (Mytherin) from this list and replace it with the name of your own character.
 
-![add character name](http://i.imgur.com/vWtVMbJ.png)
+![add character name](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/addname.png)
 
 Any characters on this list are capable of sending commands to Tibialyzer from within the Tibia chat window. Commands are an easy way of controlling Tibialyzer without leaving the chat window, although using them is not necessary they are very convenient. Below is a list of example commands, and their result.
 
@@ -31,7 +31,7 @@ Tibialyzer has a lot of settings that allow you to customize how everything work
 
 ###### Scanning Speed
 
-<img align="right" src="http://i.imgur.com/dMjL0ds.png" alt="scanning speed">
+<img align="right" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/scanningspeed.png" alt="scanning speed">
 
 Tibialyzer works by continuously scanning the memory of the Tibia application. The faster it repeats this scanning process, the faster Tibialyzer responds to in-game events, such as creatures being killed, commands given in chat and objects you look at. 
 
@@ -41,7 +41,7 @@ Reducing the scanning speed will make Tibialyzer use significantly less processi
 
 ###### Notification Position
 
-<img align="right" src="http://i.imgur.com/xHihTYs.png" alt="notification position">
+<img align="right" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/notificationposition.png" alt="notification position">
 
 By default, Tibialyzer notifications are shown in the Top-Left corner of the monitor that Tibia is on. However, if you have a smaller screen, these notifications can block part of the Tibia game window. 
 
