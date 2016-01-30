@@ -9,53 +9,53 @@ For example, the command `creature@lizard`, will return a list with all creature
 ###### Creatures
 Command | Description
 ------------ | -------------
-`creature@[creaturename]` | Displays the loot drops of [creaturename]
-`stats@[creaturename]` | Displays the stats of [creaturename]
+`creature@[creaturename]` | Displays the loot drops of `[creaturename]`
+`stats@[creaturename]` | Displays the stats of `[creaturename]`
 
 ###### Items
 Command | Description
 ------------ | -------------
-`item@[itemname]` | Displays information about [itemname]
-`[cityname]@[itemname]` | Searches for a NPC that buys or sells [itemname] in city [cityname]. For example, if you want to find which NPC sells mana potions in Darashia, you can use the command `darashia@mana potion`
-`category@[categoryname]` | Displays a list of all items that belong to the category [categoryname], e.g. `category@rods`
+`item@[itemname]` | Displays information about `[itemname]`
+`[cityname]@[itemname]` | Searches for a NPC that buys or sells `[itemname]` in city `[cityname]`. For example, if you want to find which NPC sells mana potions in Darashia, you can use the command `darashia@mana potion`
+`category@[categoryname]` | Displays a list of all items that belong to the category `[categoryname]`, e.g. `category@rods`
 
 ###### NPCs
 Command | Description
 ------------ | -------------
-`npc@[npcname]` | Displays information about [npcname]
-`npc@[cityname]` | Displays a list of all NPCs in [cityname]
+`npc@[npcname]` | Displays information about `[npcname]`
+`npc@[cityname]` | Displays a list of all NPCs in `[cityname]`
 
 
 ###### Hunts
 Command | Description
 ------------ | -------------
-`hunt@[huntname]` | Displays information about [huntname]
-`hunt@[level]` | Displays hunts that are close to level [level]
-`hunt@[min]-[max]` | Displays hunts with level between [min] and [max]
-`hunt@[cityname]` | Displays hunts in the city [cityname]
-`hunt@[creaturename]` | Displays hunts that contain the creature [creaturename]
+`hunt@[huntname]` | Displays information about `[huntname]`
+`hunt@[level]` | Displays hunts that are close to level `[level]`
+`hunt@[min]-[max]` | Displays hunts with level between `[min]` and `[max]`
+`hunt@[cityname]` | Displays hunts in the city `[cityname]`
+`hunt@[creaturename]` | Displays hunts that contain the creature `[creaturename]`
 
 
 ###### Spells
 Command | Description
 ------------ | -------------
-`spell@[spellname]` | Displays information about [spellname]
-`spell@[vocation]` | Displays all spells for [vocation]
-`[cityname]@[spellname]` | Displays a NPC that teaches [spellname] in [cityname]
+`spell@[spellname]` | Displays information about `[spellname]`
+`spell@[vocation]` | Displays all spells for `[vocation]`
+`[cityname]@[spellname]` | Displays a NPC that teaches `[spellname]` in `[cityname]`
 
 ###### Quest
 Command | Description
 ------------ | -------------
-`quest@[questname]` | Displays information about [questname]
-`quest@[cityname]` | Displays all quests in [cityname]
+`quest@[questname]` | Displays information about `[questname]`
+`quest@[cityname]` | Displays all quests in `[cityname]`
 
 ###### Outfit
 Command | Description
 ------------ | -------------
-`outfit@[outfitname]` | Displays information about [outfitname]
+`outfit@[outfitname]` | Displays information about `[outfitname]`
 
 ###### Mounts
 Command | Description
 ------------ | -------------
-`mount@[mountname]` | Displays information about [mountname]
+`mount@[mountname]` | Displays information about `[mountname]`
 
