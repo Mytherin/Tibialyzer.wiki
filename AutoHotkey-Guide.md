@@ -67,3 +67,10 @@ This is my personal hotkey setup, for inspiration.
 - `6`: Shovel
 - `Middle Mouse`: Avalanche Rune
 - `Mouse Button 3`: Rope 
+
+###### Tibialyzer Commands
+- `[`: `loot@`
+- `]`: `exp@`
+- `=`: `close@`
+- `-`: `refresh@`
+- `\`: `last@`
