@@ -6,3 +6,5 @@ Command | Description
 `damage@creature` | Displays the damage dealt by creatures in the last 15 minutes.
 
 Note that the damage meter is skewed in your favor. Damage events are only recorded if they occur on your screen. If another player damages creatures while not on your screen, that damage is not counted towards your damage meter. 
+
+![detailed damage view](http://i.imgur.com/626nDdr.png)
