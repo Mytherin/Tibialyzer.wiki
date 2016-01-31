@@ -1,4 +1,4 @@
-Tibialyzer does not have an installer. It is a portable application, meaning it is contained in a single folder and can be placed anywhere. To install Tibialyzer, download the [Tibialyzer.zip file from here](https://github.com/Mytherin/Tibialyzer/releases/download/1.0/Tibialyzer.zip) and extract its contents anywhere on your computer. You can then run Tibialyzer by starting the `Tibialyzer.exe` file.
+Tibialyzer does not have an installer. It is a portable application, meaning it is contained in a single folder and can be placed anywhere. To install Tibialyzer, download the [Tibialyzer.zip file from here](https://github.com/Mytherin/Tibialyzer/releases/download/1.0/Tibialyzer.zip) and extract its contents anywhere on your computer. You can then run Tibialyzer by starting the `Tibialyzer.exe` file (or only `Tibialyzer` if you have extensions disabled).
 
 Note that Tibialyzer requires the `Microsoft .NET Framework 4.5` (or higher) to be installed to run properly. As many applications in Windows rely on the .NET Framework, you will likely already have this installed. 
 
