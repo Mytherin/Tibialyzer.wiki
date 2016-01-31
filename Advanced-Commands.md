@@ -8,7 +8,7 @@ Command | Description
 `last@` | Executes the command that was last typed in the chat (also by other players).
 `url@` | Shows a list of all URLs recently typed in the chat (also by other players).
 `url@[playername]` | Opens the last url send by [playername] in the chat in your browser.
-`char@[charname]` | Opens the character page of the specified Tibia character in your browser. For example, `char@Mytherin` opens my character page.
+`char@[charname]` | Opens the character page of the specified Tibia character in your browser. For example, `char@Mytherin` opens [my character page](https://secure.tibia.com/community/?subtopic=characters&name=mytherin).
 `wiki[search]` | Opens the `tibia.wikia.com` page for the specified search term in your browser. For example, `wiki@golden armor` opens [the golden armor page](http://tibia.wikia.com/wiki/Golden_Armor).
 `clipboard@` | Copies a string describing the loot you have found to the clipboard.
 
@@ -18,8 +18,8 @@ These commands are used by Tibialyzer internally, but can also be used by the pl
 
 Command | Description
 ------------ | -------------
-`pickup@[itemname]` | Set the pick-up flag of the item type [itemname] to true.
-`nopickup@[itemname]` | Set the pick-up flag of the item type [itemname] to false.
-`convert@[itemname]` | Set the pick-up flag of the item type [itemname] to true.
-`noconvert@[itemname]` | Set the pick-up flag of the item type [itemname] to false.
-`setval@[itemname]=[value]` | Set the value of [itemname] to [value].
+`pickup@[itemname]` | Set the pick-up flag of the item type `[itemname]` to true.
+`nopickup@[itemname]` | Set the pick-up flag of the item type `[itemname]` to false.
+`convert@[itemname]` | Set the pick-up flag of the item type `[itemname]` to true.
+`noconvert@[itemname]` | Set the pick-up flag of the item type `[itemname]` to false.
+`setval@[itemname]=[value]` | Set the value of `[itemname]` to `[value]`.
