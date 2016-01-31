@@ -57,7 +57,7 @@ However, hunts have additional options. For each hunt, you can specify a set of 
 
 Setting | Description
 ------------ | -------------
-`Display All Creatures` | If this setting is disabled, and the `loot@` command is performed, **only** the loot of the tracked creatures is displayed. 
+`Display All Creatures` | If this setting is disabled, **only** the loot of the tracked creatures is displayed. 
 `Automatically active this hunt if tracked creature is killed.` | If any of the tracked creatures are killed, this hunt is set as the currently active hunt.
 `Add tracked creatures to this hunt, even if hunt is not active` | If any of the tracked creatures are killed, the loot of the tracked creature is added to this hunt **in addition to** being added to the currently active hunt.
 
