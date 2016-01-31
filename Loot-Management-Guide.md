@@ -48,7 +48,7 @@ We have tried our best to make the value of items in Tibialyzer accurate. Howeve
 
 
 ## Hunt Management
-Tibialyzer records the loot you find in **Hunts**. A **Hunt** in Tibialyzer is an object that stores the loot you find. Hunts can be managed through on the **Hunting** page of Tibialyzer.
+Tibialyzer records the loot you find in **Hunts**. A **Hunt** in Tibialyzer is an object that stores the loot you find. Hunts can be managed on the **Hunting** page of Tibialyzer.
 
 Whenever you kill a creature, the loot is added to the **active hunt** (or **current hunt**). You can switch which hunt is active by selecting a different hunt and pressing the `Set As Active Hunt` button. Alternatively, you can use the `switch@[huntname]` command. 
 
@@ -57,11 +57,11 @@ However, hunts have additional options. For each hunt, you can specify a set of 
 
 Setting | Description
 ------------ | -------------
-`Display All Creatures` | If this setting is disabled, and the `loot@` command is performed, any of the creatures that are **only** the loot of the tracked creatures is displayed. 
+`Display All Creatures` | If this setting is disabled, and the `loot@` command is performed, **only** the loot of the tracked creatures is displayed. 
 `Automatically active this hunt if tracked creature is killed.` | If any of the tracked creatures are killed, this hunt is set as the currently active hunt.
 `Add tracked creatures to this hunt, even if hunt is not active` | If any of the tracked creatures are killed, the loot of the tracked creature is added to this hunt **in addition to** being added to the currently active hunt.
 
-In addition to these settings relating to tracked creatures, hunts have the following settings/options.
+In addition to these settings relating to tracked creatures, hunts have the following settings/buttons.
 
 Setting | Description
 ------------ | -------------
@@ -74,4 +74,4 @@ Setting | Description
 ## Personal Usage
 My personal usage of hunts is as follows. I have one Main Hunt. This hunt holds the loot of the current hunt I am on. I `reset@` this hunt every time I go back to town to resupply. 
 
-In addition to the Main Hunt, I have several hunts to keep track of total kills of certain creatures. I have, for example, a `Demons` hunt that has `Demon` as tracked creature and the setting `Add tracked creatures to this hunt, even if hunt is not active` enabled. Whenever I kill a `Demon`, it is added to the `Demons` hunt. Using this hunt, I can keep track of my total loot of all demons, and look at it through the command `loot@demon`.
+In addition to the Main Hunt, I have several hunts to keep track of total kills of certain creatures. I have, for example, a `Demons` hunt that has `Demon` as tracked creature and the setting `Add tracked creatures to this hunt, even if hunt is not active` enabled. Whenever I kill a `Demon`, it is added to the `Demons` hunt. Using this hunt, I can keep track of my total loot of all demons, and look at it through the command `loot@demons`.
