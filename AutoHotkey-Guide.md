@@ -77,3 +77,4 @@ This is my personal hotkey setup, for inspiration.
 - `=`: `close@`
 - `-`: `refresh@`
 - `\`: `last@`
+- `P`: `damage@`
