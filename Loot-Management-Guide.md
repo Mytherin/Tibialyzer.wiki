@@ -24,6 +24,23 @@ Command | Description
 `skin@[creaturename]` | Adds a skin of [creaturename] to the current hunt.
 `skin@[creaturename]@[count]` | Adds [count] skins of [creaturename] to the current hunt.
 
+## Item Management
+<img align="right" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/itemview.png" alt="Item view of golden armor">
+When hunting in Tibia, it is unlikely that you will pick up every single item that a creature drops. Certain items are simply not worth the effort of picking up and selling, and other items are too heavy to take with you. In Tibialyzer, you can specify which items you want to pick up and which you want to discard. Note that **discarding** items means that they will not show up in the `loot@` view.
+
+You can specify for each individual item whether you want to pick it up or discard it. View an item using the `item@[itemname]` command and check or uncheck the `Pick Up Item` box.
+
+You can also change the items you pick up based on the **gold/cap ratio**. The `gold/cap ratio` is determined by taking the value of an item, and dividing that by how much the item weighs. For example, the `gold/cap ratio` of a `plate armor` is `400 / 120 = 3.33`. 
+
+In the **Database** tab, you can specify a `gold/cap discard ratio`. Any items with a `gold/cap ratio` below  this specified ratio will be discarded, and any items with a higher `gold/cap ratio` will be picked up. You can specify your own `gold/cap ratio`, or select one of the presets.
+
+###### Convert To Gold
+Certain items might be worth picking up, but will not look very interesting in a `loot@` screenshot. In addition to being able to specify whether or not you pick up specific items, you can also specify whether to **convert items to gold**. Any items that are **picked up** and **converted to gold** will not be individually displayed in the `loot@` view. Instead, their value will be added to the total gold you have found.
+
+###### Adjusting the Value of Items
+We have tried our best to make the value of items in Tibialyzer accurate. However, different items have different values on different worlds. Certain item values might not be accurate on your world. To fix this, you can manually adjust the value of items in the `item@` view. Simply click on the `up` arrows to increase the value of an item, and click on the `down` arrows to decrease it.
+
+
 ## Hunt Management
 Tibialyzer records the loot you find in **Hunts**. A **Hunt** in Tibialyzer is an object that stores the loot you find. Hunts can be managed through on the **Hunting** page of Tibialyzer.
 
