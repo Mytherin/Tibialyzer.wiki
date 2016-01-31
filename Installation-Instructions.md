@@ -23,3 +23,6 @@ However, support for Linux (using Mono) is being worked on.
 
 ### Quick Start Guide
 After you have installed Tibialyzer, you might want to take a look at the [Quick Start Guide](https://github.com/Mytherin/Tibialyzer/wiki/Quick-Start-Guide).
+
+### Building Instructions
+If you want to build and compile Tibialyzer yourself, take a look at the [Building Instructions](https://github.com/Mytherin/Tibialyzer#building-tibialyzer).
