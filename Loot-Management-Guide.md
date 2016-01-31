@@ -37,6 +37,12 @@ In the **Database** tab, you can specify a `gold/cap discard ratio`. Any items w
 ###### Convert To Gold
 Certain items might be worth picking up, but will not look very interesting in a `loot@` screenshot. In addition to being able to specify whether or not you pick up specific items, you can also specify whether to **convert items to gold**. Any items that are **picked up** and **converted to gold** will not be individually displayed in the `loot@` view. Instead, their value will be added to the total gold you have found.
 
+###### Raw and All Loot Display
+When you take a look at the `loot@` screen, you will see three display options. `Normal`, `All` and `Raw`. 
+- `Normal` respects both the `pick up` and `convert` flags.
+- `All` ignores the `pick up` flag and displays all items.
+- `Raw` ignores both the `pick up` and `discard` flags, and displays all items without converting anything to gold.
+
 ###### Adjusting the Value of Items
 We have tried our best to make the value of items in Tibialyzer accurate. However, different items have different values on different worlds. Certain item values might not be accurate on your world. To fix this, you can manually adjust the value of items in the `item@` view. Simply click on the `up` arrows to increase the value of an item, and click on the `down` arrows to decrease it.
 
