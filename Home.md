@@ -64,3 +64,7 @@ Tibialyzer recognizes when you advance in level. If the `Automatically Copy Skil
 Tibialyzer also keeps track of the experience you gain. Using the exact formula that is used by the Tibia client itself, it can compute the experience per hour you are currently earning. 
 
 You can view this by executing the `exp@` command, which can be conveniently hotkeyed to a single key using the [AutoHotkey Integration](https://github.com/Mytherin/Tibialyzer/wiki/AutoHotkey-Guide). You will no longer have to stand still while you mouseover the skill tab to view the experience you are earning.
+
+## Task Information
+<img align="right" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/taskinformation.png" alt="experience gain notification">
+Tibialyzer can tell you information about `Killing In The Name Of...` tasks. It can show you a list of all possible tasks for your level range, and give you a quick overview of each of the tasks. It will suggest hunting places for the task, and show you where you can find the tasks' boss.
