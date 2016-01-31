@@ -1,4 +1,4 @@
-When you start up Tibialyzer, it will automatically start scanning the Tibia client if one is running. 
+Prior to following this guide, you might want to look at the [Installation Instructions](https://github.com/Mytherin/Tibialyzer/wiki/Installation-Instructions).
 
 Tibialyzer relies on the server log for everything. You **must** have timestamps enabled. Tibialyzer uses timestamps to quickly identify console messages. 
 
@@ -10,6 +10,8 @@ Enabling all options is recommended, as indicated in the image below. These sett
 
 
 #### Enabling Commands
+
+Now start up Tibialyzer by opening the **Tibialyzer.exe** file. When you start up Tibialyzer, it will automatically start scanning the Tibia client if one is running. 
 
 After you have started Tibialyzer, you will need to add the name of your character to the list of characters that Tibialyzer accepts commands from. Remove my name (Mytherin) from this list and replace it with the name of your own character.
 
