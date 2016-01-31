@@ -33,7 +33,7 @@ Instead of typing commands, you can also look at creatures, items and npcs in Ti
 
 Go ahead and give it a shot, look (shift+click) at your armor or at a nearby creature or npc. Tibialyzer will open a notification that gives you more information about the object. 
 
-If you dislike this feature, you can disable it by unchecking the box `Automatically View Looked At Objects` in the `Settings` tab.
+If you dislike this feature, you can disable it by unchecking the box `Automatically View Looked At Objects` in the **Settings** tab.
 
 #### Important Settings
 
@@ -45,7 +45,7 @@ Tibialyzer has a lot of settings that allow you to customize how everything work
 
 Tibialyzer works by continuously scanning the memory of the Tibia application. The faster it repeats this scanning process, the faster Tibialyzer responds to in-game events, such as creatures being killed, commands given in chat and objects you look at. 
 
-However, faster scanning will use more CPU power, and may slow down your computer. You can adjust the `Scanning Speed` using the slider found under the `Settings` tab. 
+However, faster scanning will use more CPU power, and may slow down your computer. You can adjust the `Scanning Speed` using the slider found under the **Settings** tab. 
 
 Reducing the scanning speed will make Tibialyzer use significantly less processing power. However, it will also respond significantly slower to in-game events.
 
@@ -55,7 +55,7 @@ Reducing the scanning speed will make Tibialyzer use significantly less processi
 
 By default, Tibialyzer notifications are shown in the Top-Left corner of the monitor that Tibia is on. However, if you have a smaller screen, these notifications can block part of the Tibia game window. 
 
-In this case, you might want to move the notifications to a different position. You can alter the position of the various types of notifications in the `Notifications` tab. 
+In this case, you might want to move the notifications to a different position. You can alter the position of the various types of notifications in the **Notifications** tab. 
 
 ## Learning More
 
