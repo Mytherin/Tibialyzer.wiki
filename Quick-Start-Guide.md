@@ -8,16 +8,11 @@ Enabling all options is recommended, as indicated in the image below. These sett
 
 ![enabled console options](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/console.png)
 
+Now start up Tibialyzer by opening the **Tibialyzer.exe** file. When you start up Tibialyzer, it will automatically start scanning the Tibia client if one is running. 
 
 #### Enabling Commands
 
-Now start up Tibialyzer by opening the **Tibialyzer.exe** file. When you start up Tibialyzer, it will automatically start scanning the Tibia client if one is running. 
-
-After you have started Tibialyzer, you will need to add the name of your character to the list of characters that Tibialyzer accepts commands from. Remove my name (Mytherin) from this list and replace it with the name of your own character.
-
-![add character name](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/addname.png)
-
-Any characters on this list are capable of sending commands to Tibialyzer from within the Tibia chat window. Commands are an easy way of controlling Tibialyzer without leaving the chat window. While using them is not necessary they are very convenient. Below is a list of example commands, and their result.
+Commands are an easy way of controlling Tibialyzer without leaving the chat window. While using them is not necessary, they are very convenient. Below is a list of example commands, and their result.
 
 Command | Outcome
 ------------ | -------------
@@ -27,7 +22,19 @@ Command | Outcome
 `hunt@100` | Displays hunts for characters around level 100.
 `loot@` | Displays all loot you have found so far.
 
-Go ahead and give it a shot, type `creature@demon` in the Tibia chat window. If you have added the name of your character to the command list then you will now see a popup displaying information about demons. A full list of all commands is displayed in the Help Section of Tibialyzer.
+Go ahead and try one. You can type them in the **Command** box in the **Main** tab of Tibialyzer. Type in the command you want to try, and hit the **Execute** button. 
+
+The real utility of these commands is being able to send them from within the Tibia client itself. You can type one of these commands in the Tibia chat, and Tibialyzer will read the command and execute it for you. Neat, right?
+
+However, you wouldn't want other people to be able to execute these commands by sending you messages. Imagine if a griefer messages you a bunch of commands that interrupt your gameplay, yikes!
+
+For this reason, there is a list called **Character Names To Accept Commands From** in the **Main** tab of Tibialyzer. Tibialyzer will only execute commands given by characters whose name is in this list. 
+
+If you want to use in-game commands, you will need to add the name of your character to the list of characters that Tibialyzer accepts commands from. Remove my name (Mytherin) from this list and replace it with the name of your own character.
+
+![add character name](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/addname.png)
+
+Go ahead and give it a shot, type `creature@demon` in the Tibia chat window. If you have added the name of your character to the command list then you will now see a popup displaying information about demons. A full list of all commands is displayed in the **Help** tab of Tibialyzer.
 
 #### Looking At Objects
 
