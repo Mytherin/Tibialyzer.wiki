@@ -56,3 +56,7 @@ Reducing the scanning speed will make Tibialyzer use significantly less processi
 By default, Tibialyzer notifications are shown in the Top-Left corner of the monitor that Tibia is on. However, if you have a smaller screen, these notifications can block part of the Tibia game window. 
 
 In this case, you might want to move the notifications to a different position. You can alter the position of the various types of notifications in the `Notifications` tab. 
+
+## Learning More
+
+After you have setup Tibialyzer and have started using it, you might want to refer to the [feature list and set of in-depth guides](https://github.com/Mytherin/Tibialyzer/wiki).
