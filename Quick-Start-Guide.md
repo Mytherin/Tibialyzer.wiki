@@ -4,7 +4,7 @@ Tibialyzer relies on the server log for everything. You **must** have timestamps
 
 Other console settings are optional. However, disabling them will also disable various parts of Tibialyzer. If you disable Status Messages, the Damage Chart will not work because there are no damage messages in the server log.
 
-Enabling all options is recommended, as indicated in the image below. These settings can be found in the **Console** section of **Settings** menu.
+Enabling all options is recommended, as indicated in the image below. These settings can be found in the **Console** section of **Settings** menu in the Tibia client.
 
 ![enabled console options](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/console.png)
 
