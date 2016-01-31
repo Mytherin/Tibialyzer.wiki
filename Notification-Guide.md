@@ -21,7 +21,7 @@ If you enable the setting `Show Notifications for Items with Gold/Cap Ratio`, lo
 **Note:** If you have both `Notification Value` and `Notification Ratio` enabled, notifications will only be shown when **both** conditions are true. So if you have **Notification Value = 100** and **Notification Ratio = 10**, a notification will not be shown when a Plate Armor drops, as that has a **gold/cap ratio** lower than 10.
 
 #### Notification on Specific Items
-You can also specify specific items to be notified of when they drop. This is useful for specifying items that are easy to miss, such as `Honeycombs` when you are walking through Tiquanda, or `White Pieces of Cloth` when you are walking through Drefia.
+You can also specify individual items to be notified of. This is useful if you want to be notified of items that are easy to miss, such as `Honeycombs` when you are walking through Tiquanda, or `White Pieces of Cloth` when you are walking through Drefia.
 
 Fill in the items you want to be notified of when they drop, one item per line. 
 
