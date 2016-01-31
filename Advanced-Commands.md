@@ -11,6 +11,7 @@ Command | Description
 `char@[charname]` | Opens the character page of the specified Tibia character in your browser. For example, `char@Mytherin` opens [my character page](https://secure.tibia.com/community/?subtopic=characters&name=mytherin).
 `wiki[search]` | Opens the `tibia.wikia.com` page for the specified search term in your browser. For example, `wiki@golden armor` opens [the golden armor page](http://tibia.wikia.com/wiki/Golden_Armor).
 `clipboard@` | Copies a string describing the loot you have found to the clipboard.
+`look@` | Shows a list of all items, creatures and NPCs you have looked at in the last 5 minutes.
 
 
 ## Database Commands
