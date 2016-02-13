@@ -1,7 +1,7 @@
 In the latest version of Tibialyzer, it is possible to add your own custom commands. When these commands popup in chat, they will perform a system call (i.e. a command like you type into the 'cmd' window). On this page, I will provide a short tutorial for calling a Python script using a custom command. 
 
 ## Play Music
-On my computer, I have a bunch of Python scripts that I use to easily perform various actions. For this tutorial, I will use one of my Python scripts that searches for songs on my computer and then plays them.
+On my computer, I have a bunch of Python scripts that I use to automate various actions. For this tutorial, I will use one of my Python scripts that searches for songs on my computer and then plays them.
 
 The final Tibialyzer command will look like this. 
 
