@@ -45,7 +45,7 @@ For more information about the AutoHotkey integration, see the [AutoHotkey Guide
 
 While hunting, Tibialyzer tracks all items that drop. Tibialyzer can also inform you when valuable items drop so you can be sure that you do not leave valuable loot behind. 
 
-For more information about notifications, see the [Notification Guide](https://github.com/Mytherin/Tibialyzer/wiki/Popup-Guide).
+For more information about notifications, see the [Popup Guide](https://github.com/Mytherin/Tibialyzer/wiki/Popup-Guide).
 
 ## Screenshots
 
