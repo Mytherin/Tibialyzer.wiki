@@ -4,11 +4,22 @@ Tibialyzer relies on the server log for everything. You **must** have timestamps
 
 Other console settings are optional. However, disabling them will also disable various parts of Tibialyzer. If you disable Status Messages, the Damage Chart will not work because there are no damage messages in the server log.
 
+## Standalone Client (C++ Client)
 Enabling all options is recommended, as indicated in the image below. These settings can be found in the **Console** section of **Settings** menu in the Tibia client.
 
 ![enabled console options](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/console.png)
 
+## Flash Client
+In the flash client, the settings can be found in the **Messages** tab of the **Options** menu.
+
+![enabled console options flash client](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/flashclientconsole.png)
+
 Now start up Tibialyzer by opening the **Tibialyzer.exe** file. When you start up Tibialyzer, it will automatically start scanning the Tibia client if one is running. 
+
+## Selecting the Client
+If you are using the Flash Client, you will have to select the client that you want to use. On the **Main** tab in Tibialyzer, click on the **Select Tibia Client** button. Then, a menu should popup as indicated in the screenshot below. In this menu, select the flash client, as in the screenshot below. Note that there might be multiple flash clients showing here. Only one will work, so if the flash client you selected does not work, try the other flash client.
+
+![enabled console options flash client](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/selectflashclient.png)
 
 #### Enabling Commands
 
@@ -22,13 +33,13 @@ Command | Outcome
 `hunt@100` | Displays hunts for characters around level 100.
 `loot@` | Displays all loot you have found so far.
 
-Go ahead and try one. You can type them in the **Command** box in the **Main** tab of Tibialyzer. Type in the command you want to try, and hit the **Execute** button. 
+Go ahead and try one. You can type them in the **Execute Tibialyzer Command** box in the **Main** tab of Tibialyzer. Type in the command you want to try, and hit the **Execute Command** button. 
 
 The real utility of these commands is being able to send them from within the Tibia client itself. You can type one of these commands in the Tibia chat, and Tibialyzer will read the command and execute it for you. Neat, right?
 
 However, you wouldn't want other people to be able to execute these commands by sending you messages. Imagine if a griefer messages you a bunch of commands that interrupt your gameplay, yikes!
 
-For this reason, there is a list called **Character Names To Accept Commands From** in the **Main** tab of Tibialyzer. Tibialyzer will only execute commands given by characters whose name is in this list. 
+For this reason, there is a list called **Character Names** in the **Main** tab of Tibialyzer. Tibialyzer will only execute commands given by characters whose name is in this list. 
 
 If you want to use in-game commands, you will need to add the name of your character to the list of characters that Tibialyzer accepts commands from. Remove my name (Mytherin) from this list and replace it with the name of your own character.
 
@@ -42,7 +53,7 @@ Instead of typing commands, you can also look at creatures, items and npcs in Ti
 
 Go ahead and give it a shot, look (shift+click) at your armor or at a nearby creature or npc. Tibialyzer will open a notification that gives you more information about the object. 
 
-If you dislike this feature, you can disable it by unchecking the box `Automatically View Looked At Objects` in the **Settings** tab.
+If you dislike this feature, you can disable it by unchecking the box `View Looked At Objects` in the **Settings** tab.
 
 #### Important Settings
 
@@ -64,7 +75,7 @@ Reducing the scanning speed will make Tibialyzer use significantly less processi
 
 By default, Tibialyzer notifications are shown in the Top-Left corner of the monitor that Tibia is on. However, if you have a smaller screen, these notifications can block part of the Tibia game window. 
 
-In this case, you might want to move the notifications to a different position. You can alter the position of the various types of notifications in the **Notifications** tab. 
+In this case, you might want to move the notifications to a different position. You can alter the position of the various types of notifications in the **Notifications** tab. If you want to alter the position of all notifications at once, alter the settings and press the **Apply These Settings To All** button.
 
 ## Learning More
 
