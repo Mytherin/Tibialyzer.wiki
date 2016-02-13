@@ -4,9 +4,9 @@ You can also manually take screenshots using the `screenshot@` command. You can 
 
 Setting | Description
 ------------ | -------------
-`Automatically take a screenshot when you advance`|A screenshot is taken when you advance in level or skill level.
-`Automatically take a screenshot when a rare item drops`|A screenshot is taken when a valuable item drops, as indicated by the Item Notification Settings on the `Settings` page.
-`Automatically take a screenshot when you die`|You should enable this.
+`Screenshot on Skill/Level Advance`|A screenshot is taken when you advance in level or skill level.
+`Screenshot on Rare Item Drop`|A screenshot is taken when a valuable item drops, as indicated by the Item Notification Settings on the `Settings` page.
+`Screenshot on Death`|You should enable this.
 
 Below is a screenshot that was automatically taken on my death.
 
