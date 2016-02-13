@@ -60,22 +60,20 @@ If you dislike this feature, you can disable it by unchecking the box `View Look
 Tibialyzer has a lot of settings that allow you to customize how everything works. Certain settings can have a big impact on how Tibialyzer functions. Below are some important settings for customizing Tibialyzer.
 
 ###### Scanning Speed
-
-<img align="right" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/scanningspeed.png" alt="scanning speed">
-
 Tibialyzer works by continuously scanning the memory of the Tibia application. The faster it repeats this scanning process, the faster Tibialyzer responds to in-game events, such as creatures being killed, commands given in chat and objects you look at. 
 
 However, faster scanning will use more CPU power, and may slow down your computer. You can adjust the `Scanning Speed` using the slider found under the **Settings** tab. 
 
 Reducing the scanning speed will make Tibialyzer use significantly less processing power. However, it will also respond significantly slower to in-game events.
 
+![scanning speed](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/scanningspeed.png)
+
 ###### Notification Position
-
-<img align="right" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/notificationposition.png" alt="notification position">
-
 By default, Tibialyzer notifications are shown in the Top-Left corner of the monitor that Tibia is on. However, if you have a smaller screen, these notifications can block part of the Tibia game window. 
 
 In this case, you might want to move the notifications to a different position. You can alter the position of the various types of notifications in the **Notifications** tab. If you want to alter the position of all notifications at once, alter the settings and press the **Apply These Settings To All** button.
+
+![notification position](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/notificationposition.png)
 
 ## Learning More
 
