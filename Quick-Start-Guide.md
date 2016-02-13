@@ -10,7 +10,7 @@ Enabling all options is recommended, as indicated in the image below. These sett
 ![enabled console options](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/console.png)
 
 ## Flash Client
-In the flash client, the settings can be found in the **Messages** tab of the **Options** menu.
+In the flash client, the settings can be found in the **Messages** tab of the **Options** menu. Enable all the settings under the **Chat Console** header.
 
 ![enabled console options flash client](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/flashclientconsole.png)
 
