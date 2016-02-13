@@ -69,4 +69,4 @@ You can easily test whether or not a popup is displayed on a specific loot messa
 
 <img align="right" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/eventnotification.png" alt="event notification">
 ## Event Notifications
-In addition to being notified when loot drops, Tibialyzer can notify you when certain events happen. You can enable or disable this with the setting `Enable Notification On Event`.
+In addition to being notified when loot drops, Tibialyzer can notify you when certain events happen. You can enable or disable this with the setting `Popup On Event` in the **Settings** tab.
