@@ -9,7 +9,7 @@ On this page is my Todo List for Tibialyzer, shared here so other people can see
 - Add route button to map@
 
 ## Medium
-- Change memory reading of C client to the work done by Tone (see #3) **[In Progress by Mytherin]**
+- Change memory reading of C client to the work done by Tony (see #3) **[In Progress by Mytherin]**
 - Add the HUD from villor to Tibialyzer (See #16)
 - Create notification that displays player stats' (level, experience, magic level, skills with progress bars)
 - Save item waste per hunt to the loot database so it is persistent
