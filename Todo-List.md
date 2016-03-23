@@ -6,6 +6,7 @@ On this page is my Todo List for Tibialyzer, shared here so other people can see
 - Add total waste counter to summary@
 - Modify damage % to be based off of DPS instead of Total Damage
 - Add route button to map@
+- Change exported_log's file extention to txt on default, instead of blank
 
 ## Medium
 - Add the HUD from villor to Tibialyzer (See #16) **[In Progress by Mytherin]**
