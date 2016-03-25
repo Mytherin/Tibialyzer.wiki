@@ -3,13 +3,9 @@ On this page is my Todo List for Tibialyzer, shared here so other people can see
 ## Easy
 - Add option to select 'default' creature view to display when you look at a creature (stats@ or creature@)
 - Add option to select on which monitor notifications pop up, either Tibia's monitor or Tibialyzer's monitor (for people with multi-monitor setups)
-- Add total waste counter to summary@
 - Modify damage % to be based off of DPS instead of Total Damage
-- Add route button to map@
-- Change exported_log's file extention to txt on default, instead of blank
 
 ## Medium
-- Add the HUD from villor to Tibialyzer (See #16) **[In Progress by Mytherin]**
 - Create notification that displays player stats' (level, experience, magic level, skills with progress bars)
 - Save item waste per hunt to the loot database so it is persistent
 - Customizable sound effect on loot notification
