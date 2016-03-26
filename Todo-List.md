@@ -27,6 +27,3 @@ On this page is my Todo List for Tibialyzer, shared here so other people can see
 ## Hard
 - Port the Outfiter from tibia.wikia.com to Tibialyzer
 - Port to Linux using Monodevelop
-
-## Unknown
-- Fix Load Log From File (doesn't work anymore)
