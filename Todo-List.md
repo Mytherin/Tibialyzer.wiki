@@ -2,7 +2,6 @@ On this page is my Todo List for Tibialyzer, shared here so other people can see
 
 ## Easy
 - Add option to select 'default' creature view to display when you look at a creature (stats@ or creature@)
-- Add option to select on which monitor notifications pop up, either Tibia's monitor or Tibialyzer's monitor (for people with multi-monitor setups)
 - Modify damage % to be based off of DPS instead of Total Damage
 
 ## Medium
