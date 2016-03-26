@@ -7,7 +7,6 @@ On this page is my Todo List for Tibialyzer, shared here so other people can see
 
 ## Medium
 - Create notification that displays player stats' (level, experience, magic level, skills with progress bars)
-- Save item waste per hunt to the loot database so it is persistent
 - Customizable sound effect on loot notification
 - Smarter import log parsing: also parse Total Time Hunted based on the time of messages
 - Track achievements -> Display notification on achievement, add option to automatically copy achievement text to clipboard. Possibly add achievement icons for certain achievements (like Mount Icons for Mount achievements).
