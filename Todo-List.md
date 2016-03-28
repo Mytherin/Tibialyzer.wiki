@@ -5,6 +5,7 @@ On this page is my Todo List for Tibialyzer, shared here so other people can see
 - Modify damage % to be based off of DPS instead of Total Damage
 
 ## Medium
+- Update Wiki with new guides/screenshots
 - Create notification that displays player stats' (level, experience, magic level, skills with progress bars)
 - Customizable sound effect on loot notification
 - Smarter import log parsing: also parse Total Time Hunted based on the time of messages
