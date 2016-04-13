@@ -5,7 +5,7 @@ To fix the server log scanning after a Tibia updates, go to the Settings page an
 ![Settings->Scan Entire Memory](http://i.imgur.com/IC2F6PE.png)
 
 ## How do I update the addresses?
-The addresses are stored in the `Database\MemoryAddresses.txt` file in hex format. You can update that file manually, or look for the new addresses on a Tibia forum. Alternatively, you can find them yourself. Below is a short guide for finding the addresses yourself. Note that after updating the addresses, you will likely want to switch the scanning method back to **Scan Internal Tabs**, as this is much more efficient and avoids potential duplicate entries from copying messages.
+The addresses are stored in the `Database\MemoryAddresses.txt` file in hex format. You can look for the new addresses on a Tibia forum. Alternatively, you can find them yourself. Below is a short guide for finding the addresses yourself. Note that after updating the addresses, you will likely want to switch the scanning method back to **Scan Internal Tabs**, as this is much more efficient and avoids potential duplicate entries from copying messages.
 
 
 ## Life and Mana Addresses
