@@ -1,5 +1,5 @@
 ## Updating From Previous Version
-To import your settings from the previous version, extract the new version in a different directory and start it. Then open the **System** tab and click the **Select Tibialyzer** button under the **Import Settings From Previous Tibialyzer** header. Browse to the directory of your previous Tibialyzer installation, and select it. All your settings should now be imported.
+To import your settings from the previous version, extract the new version in a different directory and start it. Then open the **System** tab and click the **Select Tibialyzer** button under the **Import Settings From Previous Tibialyzer** header. Browse to the directory of your previous Tibialyzer installation, and select it. Note that this may take a while. After the updating is complete, all your settings should now be imported.
 
 ![import settings](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/importsettingsbutton.png)
 
