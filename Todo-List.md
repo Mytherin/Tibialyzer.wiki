@@ -2,16 +2,11 @@ On this page is my Todo List for Tibialyzer, shared here so other people can see
 
 ## Easy
 - Add option to select 'default' creature view to display when you look at a creature (stats@ or creature@)
-- Modify damage % to be based off of DPS instead of Total Damage
 
 ## Medium
 - Update Wiki with new guides/screenshots
-- Create notification that displays player stats' (level, experience, magic level, skills with progress bars)
 - Customizable sound effect on loot notification
 - Smarter import log parsing: also parse Total Time Hunted based on the time of messages
-- Track achievements -> Display notification on achievement, add option to automatically copy achievement text to clipboard. Possibly add achievement icons for certain achievements (like Mount Icons for Mount achievements).
-- For char@ command, show information in a compact notification instead of loading a website.
-- Track damage dealt to each monster type, and allow filtering in damage@ based on the monsters in question (e.g. only show damage done to Behemoths, or show damage to boss).
 - Backpack screenshot: Export loot in the form of a 'backpack screenshot' that many Tibia loot pictures use; i.e. many backpacks filled with items. 
 
 ###### Database Stuff
