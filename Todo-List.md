@@ -16,7 +16,6 @@ On this page is my Todo List for Tibialyzer, shared here so other people can see
 - In tibia.wikia.com scan script: make it so redirects work properly
 - Fix quest rewards scanning to include a count of each item
 - Remove HuntDirections
-- Add achievements to database (scan achievement list: http://tibia.wikia.com/wiki/Achievements)
 - Rework QuestDirections to work based off of the new route@ pathfinding and make quest direction box look better
 
 ## Hard
