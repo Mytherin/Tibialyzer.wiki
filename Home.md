@@ -14,7 +14,7 @@ While you are hunting, you can quickly see the amount of items that have dropped
 
 In addition, it also allows you to save these log messages to a file. No longer will you have to remember to press `Save Window` after every hunt.
 
-For more information on loot and hunt management, see the [Loot Management Guide](https://github.com/Mytherin/Tibialyzer/wiki/Loot-Management-Guide).
+For more information on loot and hunt management, see the [Loot Management Guide](https://github.com/Mytherin/Tibialyzer/wiki/Settings-Guide#hunts-tab).
 
 ## Information About Tibia
 Tibialyzer has a database that contains information about everything in Tibia. It contains detailed information about creatures, items, npcs, hunting places, quests, outfits and mounts. 
@@ -45,7 +45,7 @@ For more information about the AutoHotkey integration, see the [AutoHotkey Guide
 
 While hunting, Tibialyzer tracks all items that drop. Tibialyzer can also inform you when valuable items drop so you can be sure that you do not leave valuable loot behind. 
 
-For more information about notifications, see the [Popup Guide](https://github.com/Mytherin/Tibialyzer/wiki/Popup-Guide).
+For more information about notifications, see the [Popup Guide](https://github.com/Mytherin/Tibialyzer/wiki/Settings-Guide#popups-tab).
 
 ## Screenshots
 
