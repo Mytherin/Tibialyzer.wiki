@@ -1,5 +1,13 @@
 When CipSoft updates the Tibia client, the memory addresses used by Tibialyzer to read things from the client (such as life/mana) are no longer correct. This is because Tibialyzer relies on the life being in an exact position in Tibia's memory, and this position changes after the client changes. This means that the memory addresses of Tibialyzer have to be updated before Tibialyzer will function correctly again.
 
+![Main Tab](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/maintab.png)
+
+On the main tab, you can redownload the new memory addresses from the internet. You should first try the `Download New Addresses` button, this will download new addresses from the Tibialyzer github page. However, if I have not updated the memory addresses yet, this will not work. 
+
+If that does not work, you can try the `Generate Partial Addresses` which will get the addresses from someone elses' page (which usually updates faster than mine).
+
+If that does not work, keep reading.
+
 ## What can you do?
 To fix the server log scanning after a Tibia updates, go to the Settings page and select "Scan Entire Memory". This will fix the server log scanning, meaning Tibialyzer will again correctly measure creatures killed, loot found and damage dealt. Note that the HUDs will still not work, because those addresses are unknown to Tibia!
 ![Settings->Scan Entire Memory](http://i.imgur.com/IC2F6PE.png)
