@@ -65,6 +65,18 @@ Tibialyzer also keeps track of the experience you gain. Using the exact formula 
 
 You can view this by executing the `exp@` command, which can be conveniently hotkeyed to a single key using the [AutoHotkey Integration](https://github.com/Mytherin/Tibialyzer/wiki/AutoHotkey-Guide). You will no longer have to stand still while you mouseover the skill tab to view the experience you are earning.
 
+## HUDs
+![Health List](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/healthlist.png)
+![Status Bars](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/statusbars.png)
+![Portrait](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/portrait.png)
+![Curved HUD](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/curvedhud.png)
+
+Tibialyzer allows you to use HUDs in the standalone client. Similar to the flash client, you can see your health in a much bigger HUD bar or curved HUD directly on the screen. In addition, you can see when you almost gain a level and keep track of the life of your allies even when the Tibia screen gets cluttered. 
+
+## Event Notifications
+<img align="right" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/eventnotification.png" alt="event notification">
+In addition to being notified when loot drops, Tibialyzer can notify you when certain events happen. You can enable or disable this with the setting `Popup On Event` in the **Settings** tab.
+
 ## Task Information
 <img align="right" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/taskinformation.png" alt="experience gain notification">
 Tibialyzer can tell you information about `Killing In The Name Of...` tasks. It can show you a list of all possible tasks for your level range, and give you a quick overview of each of the tasks. It will suggest hunting places for the task, and show you where you can find the tasks' boss.
