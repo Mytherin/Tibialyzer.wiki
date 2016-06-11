@@ -17,7 +17,7 @@ In the flash client, the settings can be found in the **Messages** tab of the **
 Now start up Tibialyzer by opening the **Tibialyzer.exe** file. When you start up Tibialyzer, it will automatically start scanning the Tibia client if one is running. 
 
 ## Selecting the Client
-If you are using the Flash Client, you will have to select the client that you want to use. On the **Main** tab in Tibialyzer, click on the **Select Tibia Client** button. Then, a menu should popup as indicated in the screenshot below. In this menu, select the flash client, as in the screenshot below. Note that there might be multiple flash clients showing here. Only one will work, so if the flash client you selected does not work, try the other flash client.
+If you are using the Flash Client, you will have to select the client that you want to use. On the **Main** tab, you should first try the **Detect Flash Client** button. If that does not work, click on the **Select Tibia Client** button. Then, a menu should popup as indicated in the screenshot below. In this menu, select the flash client, as in the screenshot below. Note that there might be multiple flash clients showing here. Only one will work, so if the flash client you selected does not work, try the other flash client.
 
 ![enabled console options flash client](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/selectflashclient.png)
 
