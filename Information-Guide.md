@@ -7,12 +7,22 @@ If you perform a command that requires the name of an object in Tibia, such as `
 For example, the command `creature@lizard`, will return a list with all creatures with `Lizard` in their name. The command `creature@` will return a list of all creatures.
 
 ###### Creatures
+
+<img align="left" alt="stats@demon" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/creaturestats.png">
+
+<img align="left" alt="creature@ogre brute" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/creatureinformation.png">
+
 Command | Description
 ------------ | -------------
 `creature@[creaturename]` | Displays the loot drops of `[creaturename]`
 `stats@[creaturename]` | Displays the stats of `[creaturename]`
 
 ###### Items
+
+<img align="left" alt="category@sword weapons" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/category.png">
+
+<img align="left" alt="item@golden armor" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/itemview.png">
+
 Command | Description
 ------------ | -------------
 `item@[itemname]` | Displays information about `[itemname]`
@@ -20,6 +30,8 @@ Command | Description
 `category@[categoryname]` | Displays a list of all items that belong to the category `[categoryname]`, e.g. `category@rods`
 
 ###### NPCs
+<img align="left" alt="npc@rashid" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/npcinformation.png">
+
 Command | Description
 ------------ | -------------
 `npc@[npcname]` | Displays information about `[npcname]`
@@ -27,6 +39,10 @@ Command | Description
 
 
 ###### Hunts
+<img align="left" alt="hunt@150" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/huntsuggestions.png">
+
+<img align="left" alt="hunt@corruption hole" src="https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/huntinformation.png">
+
 Command | Description
 ------------ | -------------
 `hunt@[huntname]` | Displays information about `[huntname]`
@@ -37,6 +53,7 @@ Command | Description
 
 
 ###### Spells
+
 Command | Description
 ------------ | -------------
 `spell@[spellname]` | Displays information about `[spellname]`
@@ -58,4 +75,14 @@ Command | Description
 Command | Description
 ------------ | -------------
 `mount@[mountname]` | Displays information about `[mountname]`
+
+
+###### Achievements
+
+![achievement@peazzekeeper](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/achievement.png)
+
+Command | Description
+------------ | -------------
+`achievement@[achievementname]` | Displays information about `[achievementname]`
+
 
