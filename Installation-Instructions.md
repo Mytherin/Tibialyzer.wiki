@@ -2,22 +2,20 @@ Tibialyzer does not have an installer. It is a portable application, meaning it 
 
 After extracting Tibialyzer, you can run Tibialyzer by starting the `Tibialyzer.exe` file (or only `Tibialyzer` if you have extensions disabled).
 
-Note that Tibialyzer requires the `Microsoft .NET Framework 4.5` (or higher) to be installed to run properly. As many applications in Windows rely on the .NET Framework, you will likely already have this installed. 
+Note that Tibialyzer requires the `Microsoft .NET Framework 4.5` (or higher) to be installed to run properly. As many applications in Windows rely on the .NET Framework, you will likely already have this installed. Note that `Microsoft .NET Framework 4.6.1` is recommended.
 
-If starting `Tibialyzer.exe` results in the error shown in the image below, you will have to download `Microsoft .NET Framework 4.5`. You can download this framework from [Microsoft's official website](https://www.microsoft.com/en-us/download/details.aspx?id=30653).
+If starting `Tibialyzer.exe` results in the error shown in the image below, you will have to download `Microsoft .NET Framework 4.5` (or higher). You can download the recommended `Microsoft .NET Framework 4.6.1` from [Microsoft's official website](https://www.microsoft.com/en-us/download/details.aspx?id=49981). Alternatively, you can download the `Microsoft .NET Framework 4.5` from [Microsoft's official website](https://www.microsoft.com/en-us/download/details.aspx?id=30653).
 
 ![missing dotnet framework](https://raw.githubusercontent.com/Mytherin/Tibialyzer/master/Images/dotnetframeworkmissing.png)
 
 ### Supported Systems
-Tibialyzer works for both the standalone client and the flash client. However, if you are using the flash client you will have to select the Flash application by pressing the **Select Tibia Client** button.
+Tibialyzer works for both the standalone client and the flash client. However, if you are using the flash client you will have to select the Flash application by pressing the **Detect Flash Client** button. Note that the flash clients are only supported for the Firefox and Chrome browsers. 
 
 Currently, Tibialyzer only works on the following operating systems. 
 - `Windows Vista`
 - `Windows 7`
 - `Windows 8/8.1`
 - `Windows 10`
-
-However, support for Linux (using Mono) is being worked on.
 
 ### Uninstall Instructions
  To uninstall Tibialyzer, simply delete the Tibialyzer folder. Tibialyzer does not modify anything on your computer aside from the folder it is located in.
