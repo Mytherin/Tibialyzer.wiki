@@ -47,6 +47,9 @@ If you want to use in-game commands, you will need to add the name of your chara
 
 Go ahead and give it a shot, type `creature@demon` in the Tibia chat window. If you have added the name of your character to the command list then you will now see a popup displaying information about demons. A full list of all commands is displayed in the **Help** tab of Tibialyzer.
 
+If commands do not work, try downloading new addresses by clicking the Download New Addresses button on the main tab.
+![image](https://cloud.githubusercontent.com/assets/17644820/17455776/e0d1c63a-5bc2-11e6-9860-bf7f7eed71be.png)
+
 #### Looking At Objects
 
 Instead of typing commands, you can also look at creatures, items and npcs in Tibia. When Tibialyzer detects that you have looked at an object, it will open a notification that contains information about that object. 
